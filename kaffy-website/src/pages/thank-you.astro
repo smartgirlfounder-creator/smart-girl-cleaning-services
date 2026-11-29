@@ -16,6 +16,10 @@ import Base from '../layouts/Base.astro';
   if (f === 'cleaning') {
     document.getElementById('ty-text')!.textContent = 'Your cleaning request has been received. Smart Girl Cleaning Services will contact you shortly with a quote.';
   }
+  if (f === 'quiz') {
+    document.getElementById('ty-title')!.textContent = 'Thank you. I’ve got your answers.';
+    document.getElementById('ty-text')!.textContent = 'I’ll personally review everything you shared and message you on WhatsApp within 24 hours with the right next step for your business. Keep an eye on your phone.';
+  }
   if (f === 'newsletter') {
     document.getElementById('ty-title')!.textContent = 'You’re in.';
     document.getElementById('ty-text')!.textContent = 'Welcome to The Business Growth Letter. Look out for the next one in your inbox.';

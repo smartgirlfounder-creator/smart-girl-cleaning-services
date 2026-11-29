@@ -1,0 +1,420 @@
+---
+// Cleaning Business Quiz: replaces the free 10-minute diagnostic call form.
+// The person never sees a "result". Their answers, plus an internal stage tag and
+// suggested offers, are emailed to Kaffy so she can craft an offer and message them.
+import FormFields from '../components/FormFields.astro';
+import { formAction } from '../lib/forms';
+import Base from '../layouts/Base.astro';
+import { breadcrumbs } from '../lib/utils';
+
+type Opt = [string, string]; // [value sent in the email, label shown]
+interface Q { name: string; label: string; hint?: string; type: 'radio' | 'check' | 'text' | 'textarea'; options?: Opt[]; optional?: boolean }
+interface Step { id: string; branch?: 'starting' | 'started' | 'established' | 'all'; title: string; questions: Q[] }
+
+const steps: Step[] = [
+  {
+    id: 'stage', branch: 'all', title: 'Let’s start with where you are.',
+    questions: [{
+      name: 'stage', label: 'Where are you with your cleaning business right now?', type: 'radio', options: [
+        ['Not started yet', 'I haven’t started yet, but I want to'],
+        ['Just started (under 1 year)', 'I’ve started. Less than 1 year in'],
+        ['Running 1+ years', 'I’ve been running for 1 year or more'],
+      ],
+    }],
+  },
+
+  // ---------- NOT STARTED ----------
+  {
+    id: 's1', branch: 'starting', title: 'Getting started',
+    questions: [
+      { name: 'cleaning_experience', label: 'How much cleaning experience do you have?', type: 'radio', options: [
+        ['None', 'None. I’ll need to learn how to clean professionally'],
+        ['Home cleaning only', 'Only cleaning my own home'],
+        ['Worked for others', 'I’ve cleaned for other people or a cleaning company'],
+      ] },
+      { name: 'what_stops_you', label: 'What is stopping you from starting?', hint: 'Choose all that apply.', type: 'check', options: [
+        ['Don’t know how to clean professionally', 'I don’t know how to clean professionally'],
+        ['Don’t know how to price', 'I don’t know how to price my jobs'],
+        ['Don’t know how to get clients', 'I don’t know how to get my first clients'],
+        ['No money for equipment', 'I don’t have money for equipment'],
+        ['Fear / confidence', 'Fear. I’m not sure I can do it'],
+        ['Registration and paperwork', 'Registration and paperwork'],
+      ] },
+    ],
+  },
+  {
+    id: 's2', branch: 'starting', title: 'Your plans',
+    questions: [
+      { name: 'services_planned', label: 'Which services do you want to offer?', hint: 'Choose all that apply.', type: 'check', options: [
+        ['Home / residential', 'Home and residential cleaning'],
+        ['Post-construction', 'Post-construction cleaning'],
+        ['Office / commercial', 'Office and commercial cleaning'],
+        ['Fumigation', 'Fumigation'],
+        ['Carpet and upholstery', 'Carpet and upholstery'],
+        ['Not sure yet', 'Not sure yet'],
+      ] },
+      { name: 'start_timeline', label: 'How soon do you want to start?', type: 'radio', options: [
+        ['This month', 'This month'],
+        ['1–3 months', 'In the next 1–3 months'],
+        ['Just exploring', 'I’m just exploring for now'],
+      ] },
+    ],
+  },
+
+  // ---------- JUST STARTED ----------
+  {
+    id: 'b1', branch: 'started', title: 'Your clients',
+    questions: [
+      { name: 'clients_last_3_months', label: 'How many paying clients have you had in the last 3 months?', type: 'radio', options: [
+        ['0', 'None yet'], ['1–5', '1 to 5'], ['6–15', '6 to 15'], ['15+', 'More than 15'],
+      ] },
+      { name: 'client_sources', label: 'Where do most of your clients come from?', hint: 'Choose all that apply.', type: 'check', options: [
+        ['Friends and family', 'Friends and family'],
+        ['WhatsApp status', 'WhatsApp status'],
+        ['Social media', 'Instagram, TikTok or Facebook'],
+        ['Google', 'Google search or Google Maps'],
+        ['Referrals', 'Referrals from past clients'],
+        ['Flyers / walking around', 'Flyers or going door to door'],
+        ['Don’t know', 'I don’t really know'],
+      ] },
+    ],
+  },
+  {
+    id: 'b2', branch: 'started', title: 'Your pricing and struggles',
+    questions: [
+      { name: 'pricing_method', label: 'How do you decide your prices?', type: 'radio', options: [
+        ['I guess', 'I guess, or go with what feels right'],
+        ['Copy competitors', 'I check what others charge'],
+        ['I have a formula', 'I have my own formula'],
+        ['I use a calculator', 'I use a pricing calculator'],
+      ] },
+      { name: 'charging_worth', label: 'Do you feel you’re charging what your work is worth?', type: 'radio', options: [
+        ['Yes', 'Yes'], ['No, undercharging', 'No, I think I undercharge'], ['Not sure', 'I’m not sure'],
+      ] },
+      { name: 'started_struggles', label: 'What are you struggling with most?', hint: 'Choose all that apply.', type: 'check', options: [
+        ['Getting consistent clients', 'Getting consistent clients'],
+        ['Pricing', 'Pricing my jobs properly'],
+        ['Marketing / social media', 'Marketing and social media'],
+        ['Closing enquiries', 'People ask for prices then disappear'],
+        ['Cleaning skills', 'Cleaning skills and techniques'],
+        ['Equipment and products', 'Equipment and products'],
+        ['Staff', 'Finding or managing staff'],
+      ] },
+    ],
+  },
+
+  // ---------- ESTABLISHED ----------
+  {
+    id: 'e1', branch: 'established', title: 'Your business today',
+    questions: [
+      { name: 'monthly_revenue', label: 'Roughly how much does your business make in a month?', type: 'radio', options: [
+        ['Under ₦200k', 'Under ₦200,000'],
+        ['₦200k–₦500k', '₦200,000 to ₦500,000'],
+        ['₦500k–₦1m', '₦500,000 to ₦1 million'],
+        ['₦1m–₦3m', '₦1 million to ₦3 million'],
+        ['Above ₦3m', 'Above ₦3 million'],
+        ['Prefer not to say', 'I’d rather not say'],
+      ] },
+      { name: 'team_size', label: 'How big is your team?', type: 'radio', options: [
+        ['Just me', 'Just me'], ['1–3 staff', '1 to 3 staff'], ['4–10 staff', '4 to 10 staff'], ['10+ staff', 'More than 10 staff'],
+      ] },
+    ],
+  },
+  {
+    id: 'e2', branch: 'established', title: 'Where you want to grow',
+    questions: [
+      { name: 'established_challenges', label: 'What is holding your business back?', hint: 'Choose all that apply.', type: 'check', options: [
+        ['Consistent clients', 'Getting consistent clients every month'],
+        ['Corporate / contract clients', 'Landing corporate and contract clients'],
+        ['Pricing big jobs', 'Pricing big jobs and proposals'],
+        ['Staff', 'Hiring, training or keeping staff'],
+        ['Systems', 'No systems. Everything depends on me'],
+        ['Marketing', 'Marketing and lead generation'],
+        ['Cash flow', 'Cash flow and money management'],
+      ] },
+      { name: 'six_month_goal', label: 'What do you want your business to look like in 6 months?', type: 'textarea', optional: true },
+    ],
+  },
+
+  // ---------- EVERYONE ----------
+  {
+    id: 'c1', branch: 'all', title: 'In your own words',
+    questions: [
+      { name: 'biggest_struggle', label: 'What is the ONE thing you most want help with right now?', hint: 'Be as honest as you like. Only Kaffy reads this.', type: 'textarea' },
+      { name: 'help_preference', label: 'What kind of help would suit you best?', hint: 'Choose all that apply.', type: 'check', options: [
+        ['One-on-one mentorship', 'One-on-one mentorship with Kaffy'],
+        ['One-day intensive', 'One full-day intensive session'],
+        ['Video training', 'Video training I can watch at my own pace'],
+        ['Tools and templates', 'Tools, like a pricing calculator and templates'],
+        ['Not sure', 'Not sure. Recommend what I need'],
+      ] },
+    ],
+  },
+  {
+    id: 'c2', branch: 'all', title: 'Getting help',
+    questions: [
+      { name: 'readiness', label: 'If the right help is available, when are you ready to start?', type: 'radio', options: [
+        ['Ready now', 'Right away'],
+        ['Within a month', 'Within the next month'],
+        ['Need to save first', 'I need to save up first'],
+        ['Free help only', 'I’m only looking for free help for now'],
+      ] },
+      { name: 'budget', label: 'Roughly how much are you able to invest in your business growth?', type: 'radio', options: [
+        ['Under ₦50k', 'Under ₦50,000'],
+        ['₦50k–₦150k', '₦50,000 to ₦150,000'],
+        ['₦150k–₦300k', '₦150,000 to ₦300,000'],
+        ['Above ₦300k', 'Above ₦300,000'],
+        ['Not sure', 'Not sure yet'],
+      ] },
+      { name: 'heard_from', label: 'How did you hear about Kaffy?', type: 'radio', options: [
+        ['TikTok', 'TikTok'], ['YouTube', 'YouTube'], ['WhatsApp', 'WhatsApp'], ['Instagram / Facebook', 'Instagram or Facebook'], ['A friend', 'A friend told me'], ['Other', 'Other'],
+      ] },
+    ],
+  },
+];
+---
+<Base
+  title="Cleaning Business Quiz | Kaffy Olaitan"
+  description="Answer a few quick questions about your cleaning business. Kaffy Olaitan will personally review your answers and message you with the right next step."
+  schema={[breadcrumbs(Astro.site!, [['Home', '/'], ['Cleaning Business Quiz', '/business-quiz/']])]}
+>
+  <section class="section quiz-wrap">
+    <div class="wrap narrow">
+      <div class="quiz-intro" id="quiz-intro">
+        <span class="eyebrow">For cleaning business owners</span>
+        <h1>Where is your cleaning business stuck?</h1>
+        <p class="lead">Answer a few quick questions. It takes about 3 minutes. I’ll personally review your answers and message you on WhatsApp with the right next step for <em>your</em> business.</p>
+        <button class="btn" type="button" id="quiz-start">Start the quiz</button>
+        <p class="small-note">Free. No obligation. Your answers are private.</p>
+      </div>
+
+      <form class="form quiz" id="quiz" name="business-quiz" method="POST" action={formAction} novalidate hidden>
+        <FormFields subject="New Cleaning Business Quiz lead from kaffyolaitan.com" next="https://kaffyolaitan.com/thank-you/?form=quiz" />
+        <input type="hidden" name="lead_stage" id="f-lead-stage" />
+        <input type="hidden" name="lead_temperature" id="f-lead-temp" />
+        <input type="hidden" name="suggested_offers" id="f-suggested" />
+
+        <div class="progress" aria-hidden="true"><span id="quiz-bar"></span></div>
+        <p class="step-count" id="quiz-count"></p>
+
+        {steps.map((s) => (
+          <fieldset class="step" data-step={s.id} data-branch={s.branch} hidden>
+            <legend><h2>{s.title}</h2></legend>
+            {s.questions.map((q) => (
+              <div class="q" data-q={q.name} data-type={q.type} data-optional={q.optional ? '1' : undefined}>
+                <p class="q-label" id={`l-${q.name}`}>{q.label}</p>
+                {q.hint && <p class="hint">{q.hint}</p>}
+                {(q.type === 'radio' || q.type === 'check') && (
+                  <div class="opts" role={q.type === 'radio' ? 'radiogroup' : 'group'} aria-labelledby={`l-${q.name}`}>
+                    {q.options!.map(([v, l]) => (
+                      <label class="opt"><input type={q.type === 'radio' ? 'radio' : 'checkbox'} name={q.type === 'check' ? `${q.name}[]` : q.name} value={v} /><span>{l}</span></label>
+                    ))}
+                  </div>
+                )}
+                {q.type === 'textarea' && <textarea name={q.name} aria-labelledby={`l-${q.name}`}></textarea>}
+                {q.type === 'text' && <input name={q.name} aria-labelledby={`l-${q.name}`} />}
+                <p class="err" hidden>Please answer this question.</p>
+              </div>
+            ))}
+          </fieldset>
+        ))}
+
+        <fieldset class="step" data-step="contact" data-branch="all" hidden>
+          <legend><h2>Last step: where should I reach you?</h2></legend>
+          <div class="row">
+            <div class="q" data-q="name" data-type="text"><label for="q-name">Your name *</label><input id="q-name" name="name" autocomplete="name" /><p class="err" hidden>Please enter your name.</p></div>
+            <div class="q" data-q="whatsapp" data-type="text"><label for="q-wa">WhatsApp number *</label><input id="q-wa" name="whatsapp" type="tel" autocomplete="tel" placeholder="e.g. 0803 000 0000" /><p class="err" hidden>Please enter your WhatsApp number.</p></div>
+          </div>
+          <div class="row">
+            <div class="q" data-q="email" data-type="text" data-optional="1"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" /></div>
+            <div class="q" data-q="business_name" data-type="text" data-optional="1"><label for="q-biz">Business name (if you have one)</label><input id="q-biz" name="business_name" autocomplete="organization" /></div>
+          </div>
+          <div class="q" data-q="location" data-type="text"><label for="q-loc">City and state *</label><input id="q-loc" name="location" placeholder="e.g. Ilorin, Kwara" /><p class="err" hidden>Please enter your city and state.</p></div>
+          <div class="q" data-q="consent" data-type="consent">
+            <label class="consent"><input type="checkbox" name="consent" value="yes" /> <span>I agree that Kaffy can contact me on WhatsApp about my answers. See the <a href="/privacy/">privacy policy</a>.</span></label>
+            <p class="err" hidden>Please tick this box so I can contact you.</p>
+          </div>
+        </fieldset>
+
+        <div class="nav-row">
+          <button class="btn ghost" type="button" id="quiz-back">Back</button>
+          <button class="btn" type="button" id="quiz-next">Next</button>
+          <button class="btn" type="submit" id="quiz-submit" hidden>Send my answers</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .quiz-wrap { min-height: 70vh; }
+  .quiz-intro h1 { margin-bottom: 18px; }
+  .quiz-intro .btn { margin-top: 10px; }
+  .small-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+  .quiz fieldset { border: 0; padding: 0; margin: 0; min-width: 0; display: grid; gap: 28px; }
+  .quiz[hidden], .quiz fieldset[hidden], .quiz-intro[hidden] { display: none; }
+  .quiz legend { padding: 0; margin-bottom: 4px; }
+  .quiz legend h2 { margin: 0; }
+  .progress { height: 4px; background: var(--line); position: relative; }
+  .progress span { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--taupe); transition: width .3s; }
+  .step-count { font: 600 12px/1.4 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin: 0; }
+  .q-label { font: 600 17px/1.45 var(--sans); color: var(--black); margin: 0 0 6px; }
+  .quiz .hint { margin: 0 0 10px; }
+  .opts { display: grid; gap: 10px; margin-top: 10px; }
+  .quiz label.opt { display: flex; gap: 12px; align-items: flex-start; margin: 0; padding: 14px 16px; border: 1px solid var(--line-strong); background: var(--white); cursor: pointer; font: 400 16px/1.45 var(--sans); letter-spacing: 0; text-transform: none; color: var(--ink); }
+  .quiz label.opt:hover { border-color: var(--black); }
+  .quiz label.opt:has(input:checked) { border-color: var(--black); background: var(--ivory); }
+  .quiz .opt input { width: 20px; min-height: 20px; height: 20px; margin: 2px 0 0; flex: none; accent-color: var(--black); padding: 0; }
+  .err { color: #9b1c1c; font-size: 14px; margin: 8px 0 0; }
+  .nav-row { display: flex; gap: 12px; justify-content: space-between; flex-wrap: wrap; }
+  .nav-row .btn { flex: 1 1 140px; }
+  .nav-row .btn[hidden] { display: none; }
+</style>
+
+<script>
+  const form = document.getElementById('quiz') as HTMLFormElement;
+  const intro = document.getElementById('quiz-intro')!;
+  const back = document.getElementById('quiz-back') as HTMLButtonElement;
+  const next = document.getElementById('quiz-next') as HTMLButtonElement;
+  const submit = document.getElementById('quiz-submit') as HTMLButtonElement;
+  const bar = document.getElementById('quiz-bar')!;
+  const count = document.getElementById('quiz-count')!;
+  const allSteps = [...form.querySelectorAll<HTMLFieldSetElement>('fieldset.step')];
+  const branchOf: Record<string, string> = {
+    'Not started yet': 'starting',
+    'Just started (under 1 year)': 'started',
+    'Running 1+ years': 'established',
+  };
+  let index = 0;
+
+  const values = (name: string) => [...form.querySelectorAll<HTMLInputElement>(`[name="${name}"]:checked:enabled, [name="${name}[]"]:checked:enabled`)].map((i) => i.value);
+  const branch = () => branchOf[values('stage')[0]] ?? '';
+
+  // Only the stage question, the chosen branch and the shared steps are shown.
+  // Steps from other branches are disabled so their fields are not sent.
+  function activeSteps() {
+    const b = branch();
+    return allSteps.filter((s) => s.dataset.branch === 'all' || s.dataset.branch === b);
+  }
+
+  function show() {
+    const active = activeSteps();
+    allSteps.forEach((s) => { s.hidden = true; s.disabled = !active.includes(s); });
+    const step = active[index];
+    step.hidden = false;
+    // Until the stage is chosen we don't know the real length, so assume a typical branch.
+    const total = branch() ? active.length : 6;
+    bar.style.width = `${Math.round((index / total) * 100)}%`;
+    count.textContent = `Step ${index + 1} of ${total}`;
+    back.hidden = index === 0;
+    const last = index === active.length - 1 && !!branch();
+    next.hidden = last;
+    submit.hidden = !last;
+  }
+
+  function valid(step: HTMLFieldSetElement) {
+    let ok = true;
+    step.querySelectorAll<HTMLElement>('.q').forEach((q) => {
+      if (q.dataset.optional) return;
+      const name = q.dataset.q!;
+      const type = q.dataset.type;
+      let answered = false;
+      if (type === 'radio' || type === 'check' || type === 'consent') answered = values(name).length > 0;
+      else {
+        const field = q.querySelector<HTMLInputElement | HTMLTextAreaElement>('input, textarea')!;
+        answered = field.value.trim().length > 0;
+        if (name === 'whatsapp') answered = field.value.replace(/\D/g, '').length >= 10;
+      }
+      const err = q.querySelector<HTMLElement>('.err');
+      if (err) err.hidden = answered;
+      if (!answered) ok = false;
+    });
+    if (!ok) step.querySelector<HTMLElement>('.err:not([hidden])')?.closest('.q')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return ok;
+  }
+
+  // Internal notes for Kaffy only. The person filling the quiz never sees these.
+  function tagLead() {
+    const all = (n: string) => values(n);
+    const has = (n: string, v: string) => all(n).includes(v);
+    const offers = new Set<string>();
+    const b = branch();
+    const stuck = [...all('what_stops_you'), ...all('started_struggles'), ...all('established_challenges')];
+    const any = (...v: string[]) => v.some((x) => stuck.includes(x));
+
+    if (b === 'starting') {
+      if (has('cleaning_experience', 'None') || has('cleaning_experience', 'Home cleaning only') || any('Don’t know how to clean professionally')) offers.add('Cleaning training (Telegram videos)');
+      if (any('Don’t know how to price')) offers.add('Pricing session + Cleaning Calculator');
+      if (any('Don’t know how to get clients')) offers.add('Lead generation (consistent clients)');
+      if (any('Fear / confidence', 'Registration and paperwork')) offers.add('1-month mentorship');
+    }
+    if (b === 'started') {
+      if (has('pricing_method', 'I guess') || has('pricing_method', 'Copy competitors') || !has('charging_worth', 'Yes') || any('Pricing')) offers.add('Pricing session + Cleaning Calculator');
+      if (any('Getting consistent clients', 'Closing enquiries') || has('clients_last_3_months', '0') || has('clients_last_3_months', '1–5')) offers.add('Lead generation (consistent clients)');
+      if (any('Marketing / social media')) offers.add('Marketing training');
+      if (any('Cleaning skills')) offers.add('Cleaning training (Telegram videos)');
+      if (any('Staff')) offers.add('3-month mentorship');
+    }
+    if (b === 'established') {
+      if (any('Consistent clients', 'Marketing')) offers.add('Lead generation + Marketing');
+      if (any('Pricing big jobs', 'Corporate / contract clients')) offers.add('Pricing session + Cleaning Calculator');
+      if (any('Staff', 'Systems', 'Cash flow', 'Corporate / contract clients')) offers.add('3- to 6-month mentorship');
+    }
+    if (all('help_preference').includes('One-day intensive')) offers.add('24-hour intensive session');
+    if (all('help_preference').includes('One-on-one mentorship') && ![...offers].some((o) => o.includes('mentorship'))) offers.add('1-month mentorship');
+    if (all('help_preference').includes('Tools and templates')) offers.add('Cleaning Calculator');
+    if (offers.size === 0) offers.add('Recommend after review');
+
+    const ready = all('readiness')[0];
+    const budget = all('budget')[0];
+    let temp = 'WARM';
+    if (ready === 'Ready now' && budget && budget !== 'Under ₦50k' && budget !== 'Not sure') temp = 'HOT: ready now with budget';
+    else if (ready === 'Free help only') temp = 'COLD: wants free help';
+    else if (ready === 'Need to save first') temp = 'COOL: saving up';
+
+    const stageLabel = { starting: 'Not started', started: 'Just started', established: 'Established' }[b] ?? '';
+    (document.getElementById('f-lead-stage') as HTMLInputElement).value = stageLabel;
+    (document.getElementById('f-lead-temp') as HTMLInputElement).value = temp;
+    (document.getElementById('f-suggested') as HTMLInputElement).value = [...offers].join(' | ');
+  }
+
+  // Send multi-choice answers as one readable line each (e.g. "Pricing, Staff") instead of name[] lists.
+  function flattenChecks() {
+    const names = new Set([...form.querySelectorAll<HTMLInputElement>('input[type=checkbox][name$="[]"]')].filter((i) => !i.closest('fieldset')!.disabled).map((i) => i.name));
+    names.forEach((n) => {
+      const clean = n.slice(0, -2);
+      const joined = values(clean).join(', ') || '(none)';
+      form.querySelectorAll<HTMLInputElement>(`[name="${n}"]`).forEach((i) => i.removeAttribute('name'));
+      const h = document.createElement('input');
+      h.type = 'hidden'; h.name = clean; h.value = joined;
+      form.appendChild(h);
+    });
+  }
+
+  document.getElementById('quiz-start')!.addEventListener('click', () => {
+    intro.hidden = true; form.hidden = false; index = 0; show();
+    form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  next.addEventListener('click', () => {
+    const step = activeSteps()[index];
+    if (!valid(step)) return;
+    index++; show();
+    form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  back.addEventListener('click', () => { if (index > 0) { index--; show(); } });
+  // Changing the stage resets later answers' visibility; the user simply continues on the new branch.
+  form.querySelectorAll<HTMLInputElement>('input[name="stage"]').forEach((r) => r.addEventListener('change', show));
+  // Pressing Enter in a text box moves forward instead of submitting early.
+  form.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' || (e.target as HTMLElement).tagName !== 'INPUT') return;
+    e.preventDefault();
+    if (submit.hidden) next.click(); else form.requestSubmit(submit);
+  });
+  form.addEventListener('submit', (e) => {
+    const step = activeSteps()[index];
+    if (!valid(step)) { e.preventDefault(); return; }
+    tagLead();
+    flattenChecks();
+    submit.disabled = true; submit.textContent = 'Sending…';
+  });
+</script>

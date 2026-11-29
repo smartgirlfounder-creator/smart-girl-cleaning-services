@@ -6,12 +6,12 @@ const { dark = false } = Astro.props;
 <section class:list={['section', { dark }]} id="free-call">
   <div class="wrap split">
     <div>
-      <span class="eyebrow">Free 10-minute diagnostic call</span>
+      <span class="eyebrow">Free cleaning business quiz</span>
       <h2>Not sure what your business needs next?</h2>
-      <p class="lead">In 10 minutes, we'll find exactly where you're stuck and what your next level looks like. Then I'll recommend the right next step for you, whether that's a consultation or an offer built around your business.</p>
+      <p class="lead">Answer a few quick questions about your cleaning business. It takes about 3 minutes. I'll personally review your answers and message you with the right next step, whether that's a consultation or an offer built around your business.</p>
     </div>
     <div>
-      <a class="btn" href={settings.diagnosticUrl} target="_blank" rel="noopener">Book my free 10-minute call</a>
+      <a class="btn" href="/business-quiz/">Take the free quiz</a>
       <p class="small-note">Free. No obligation. Just clarity.</p>
       <p class="small-note">Want a one-on-one consultation with Kaffy? <a href={`https://wa.me/${settings.consultWhatsApp}?text=${encodeURIComponent('Hello Kaffy, I would like to book a one-on-one consultation.')}`} target="_blank" rel="noopener">Book on WhatsApp</a> (0707 912 6565).</p>
     </div>
