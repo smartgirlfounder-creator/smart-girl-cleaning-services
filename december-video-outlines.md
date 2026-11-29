@@ -76,7 +76,7 @@
 **7pm · I Started a Cleaning Business With ₦0: Here's What Happened** (20–25 min)
 - Hook: "I started with zero naira. No equipment, no clients, no savings. Here's exactly what I did in the first 30 days, and how you can copy it."
 - Outline: where I was before → day 1 with no money → how I got my first client (the exact message) → first job (borrowed tools, pricing, what went wrong) → weeks 2–4 → what I'd do differently → your 30-day plan
-- Thumbnail: **I STARTED WITH ₦0** · L1
+- Thumbnail: **I STARTED WITH NOTHING** · L1
 
 ## Wed 2 Dec
 **7am · How to Find Your First Cleaning Client FAST (Nigeria 2027)** (20 min)
@@ -87,7 +87,7 @@
 **1pm · Easiest ₦1 Million a Month Business in Nigeria (Seriously) ⚠️** (20 min)
 - Hook: "This is what actually pays me every month. It's not crypto or forex, and it's not selling online."
 - Outline: reveal + why it's "easy" → the ₦1M math (jobs × price) with real numbers → the 3 services that pay most → what it really takes → how to start this month
-- Thumbnail: **WHAT ACTUALLY PAYS ME** · L2
+- Thumbnail: **IT PAYS ME ₦1M/MONTH** · L2
 
 **7pm · I Left a ₦45,000 Teaching Job. How My Life Changed (Without Becoming a Millionaire)** (25 min)
 - Hook: "I'm not a millionaire, and I won't pretend. But leaving a ₦45,000 teaching job changed my life in ways money can't show."
@@ -264,7 +264,7 @@
 **1pm · The ₦0 Marketing Plan That Fills My Cleaning Calendar** (20 min)
 - Hook: "I don't spend money on ads, and my calendar still fills up. Here's my free marketing plan."
 - Outline: broadcast lists → referrals (the script) → reviews → content routine → partnerships (agents, estates) → follow-ups
-- Thumbnail: **₦0 MARKETING** · L5
+- Thumbnail: **FREE MARKETING** · L5
 
 **7pm · 🔴 LIVE: Getting Cleaning Clients (Q&A)** (60–90 min) · Thumbnail: **GET CLIENTS LIVE** · L8
 
@@ -410,7 +410,7 @@
 **1pm · Can a Cleaning Business Make You a Millionaire in Nigeria?** (20 min)
 - Hook: "Can cleaning really make you a millionaire? Let's do the math honestly."
 - Outline: what "millionaire" means → the math at each stage → what it takes → who's done it → realistic timeline
-- Thumbnail: **MILLIONAIRE?** · L2
+- Thumbnail: **CLEANING MILLIONAIRE?** · L2
 
 **7pm · The Day I Almost Quit My Cleaning Business** (15–20 min)
 - Hook: "There was a day I packed it all in my head and decided to quit. Here's what stopped me."
