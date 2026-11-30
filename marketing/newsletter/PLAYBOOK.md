@@ -1,7 +1,8 @@
 # Newsletter playbook (run every Monday and Wednesday, 11:23 WAT)
 
 Kaffy reviews each draft and taps **Send** herself on Tuesday/Thursday at about 7am WAT.
-Never send or schedule a campaign. Keep Mailchimp calls to about 5 per run (Zapier free plan: ~100 tasks/month).
+Never send or schedule a campaign.
+**Free-plan limits (learned Nov 2026):** max 250 contacts AND a monthly email-send allowance (Nov: ~456 sends used, then 'Not enough credits'). Twice-weekly to ~245 people (~2,000 sends/month) does not fit the free plan. Before building, check the list size and warn Kaffy if a send would be blocked. Keep Mailchimp calls to about 5 per run (Zapier free plan: ~100 tasks/month).
 
 ## Accounts
 - **Google Sheet:** "Get the Complete Cleaning Business Launch Guide" (id `17HcNhK-SYZPz6xxLbiOfApNcbG5vdHS_fVIBwwhFVpU`, tab "Form responses").
