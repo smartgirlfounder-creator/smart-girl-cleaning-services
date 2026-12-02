@@ -77,3 +77,6 @@ ademolalateef332@gmail.com, godakorf@gmail.com, mbsally47@gmail.com, whitneyvivi
 millymatt4422@gmail.com, hakeemmariam5@gmail.com, meemeelustre@gmail.com, qverafacilities@gmail.com (also moghaluhope@gmail.com, same buyer),
 deborahumoren2019@gmail.com, akuaasubonteng12@gmail.com (Akua Korama Asubonteng, Ghana, bought ~23 Nov 2026)
 When Kaffy shares new buyers, add them to this list; for any already in Mailchimp set CUSTOMER=yes (batch POST with update_existing true) and add to tag 289. Don't add buyers who aren't on the list just to tag them.
+
+## Waiting to be added to Mailchimp (held because the free plan is at its 250-contact / send limit)
+- Agbaje Mubarak, mubarakagbaje04@gmail.com (Launch Guide, said yes, welcome sent 2 Dec 2026). Tag launch-guide.
