@@ -80,3 +80,5 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 
 ## Waiting to be added to Mailchimp (held because the free plan is at its 250-contact / send limit)
 - Agbaje Mubarak, mubarakagbaje04@gmail.com (Launch Guide, said yes, welcome sent 2 Dec 2026). Tag launch-guide.
+- Idowu Mayowa, idowuojodun@gmail.com (Launch Guide, said yes, welcome sent 7 Dec 2026). Tag launch-guide. NOT in the Sender import CSV made 4 Dec; add when Sender is connected.
+- Note (7 Dec 2026): Kaffy is moving to Sender (sender.net). Import CSV (242 contacts incl. Mubarak) was given to her on 4 Dec. Until she says "Sender is ready", don't build Mailchimp drafts; just welcome new sign-ups from Gmail and list them here.
