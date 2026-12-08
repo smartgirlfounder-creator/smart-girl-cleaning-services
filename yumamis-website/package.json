@@ -1,0 +1,16 @@
+{
+  "name": "yumamis-website",
+  "private": true,
+  "type": "module",
+  "description": "Website for Yumamis Integrated Services Limited: cleaning and property maintenance in Victoria Island, Ikoyi, Lekki and Ajah, Lagos.",
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/check.mjs",
+    "check": "node scripts/check.mjs",
+    "keywords": "node scripts/keyword-audit.mjs"
+  },
+  "devDependencies": {
+    "marked": "14.1.4",
+    "sharp": "0.33.5",
+    "yaml": "2.6.1"
+  }
+}

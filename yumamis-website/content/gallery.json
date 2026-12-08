@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "title": "The Yumamis team at work in a living room",
+      "image": "yumamis-team-mopping-living-room",
+      "service": "home-cleaning-services-lagos",
+      "area": "",
+      "caption": "Our cleaners in Yumamis uniform: mopping, wiping glass and working through a cleaning checklist."
+    },
+    {
+      "title": "Wiping down tables and upholstery",
+      "image": "yumamis-cleaners-wiping-table-and-sofa",
+      "service": "deep-cleaning-services-lagos",
+      "area": "",
+      "caption": "Gloved, uniformed and careful with your furniture."
+    },
+    {
+      "title": "Glass and surfaces, streak-free",
+      "image": "yumamis-cleaner-wiping-glass-table",
+      "service": "window-cleaning-services-lagos",
+      "area": "",
+      "caption": "Microfibre cloths and the right products for glass."
+    },
+    {
+      "title": "The Yumamis uniform",
+      "image": "yumamis-uniform",
+      "service": "",
+      "area": "",
+      "caption": "So you and your security team always know who is at the door."
+    }
+  ]
+}
