@@ -265,11 +265,11 @@ const STEPS = [
 const stepsHtml = `<ol class="steps">${STEPS.map(([h, p], i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join("")}</ol>`;
 const COMMITMENTS = [
   ["file", "Written scope and price first", "No surprises. You see exactly what will be done, and what it costs, before work begins."],
-  ["users", "Uniformed, suitable personnel", "Our team arrives in Yumamis uniform, matched to the type of work, with one point of contact."],
+  ["users", "Vetted, uniformed team", "Every cleaner is vetted before joining us and arrives in Yumamis uniform, with one point of contact."],
+  ["box", "We bring the supplies", "Our team brings its own cleaning products and equipment, so you don't need to buy anything."],
+  ["clock", "Same-day and next-day visits", "Open every day, 7am to 7pm. Same-day and next-day bookings are usually possible."],
   ["shield", "Respect for people and property", "We respect your privacy, access instructions, house rules and the surfaces we clean."],
-  ["sparkle", "Attention to detail", "Corners, edges, tracks, vents and the places regular cleaning forgets."],
   ["tools", "Cleaning and maintenance in one", "One trusted partner for cleaning, plumbing, electrical and general upkeep."],
-  ["chat", "Feedback and follow-up", "A clear process to hear your feedback and follow up on anything you raise."],
 ];
 const commitmentsHtml = `<div class="grid g3 feats">${COMMITMENTS.map(([ic, h, p]) => `<div class="feat"><span class="ic-wrap">${icon(ic)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("")}</div>`;
 const mapEmbed = (q, title) => `<iframe class="map" title="${esc(title)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(q)}&z=13&output=embed"></iframe>`;
@@ -292,9 +292,10 @@ add("/", {
       <p class="lede">Yumamis Integrated Services provides home cleaning, deep cleaning, post-construction cleaning, office cleaning and property maintenance across <a href="/${areas[0].slug}/">Victoria Island</a>, <a href="/${areas[1].slug}/">Ikoyi</a>, <a href="/${areas[2].slug}/">Lekki</a> and <a href="/${areas[3].slug}/">Ajah</a>. One trusted partner, a written quote before work starts, and a uniformed team that respects your space.</p>
       <div class="btns"><a class="btn btn-gold btn-lg" href="/book/" data-track="book_click" data-label="hero">Book a Cleaner ${icon("arrow")}</a>${waBtn(WA_GENERAL, "Chat on WhatsApp", "btn btn-wa btn-lg", "hero")}</div>
       <ul class="trust">
-        <li>${icon("file")}Written quote first</li>
-        <li>${icon("users")}Uniformed team</li>
-        <li>${icon("tools")}Cleaning + maintenance</li>
+        <li>${icon("file")}Written quote</li>
+        <li>${icon("users")}Vetted team</li>
+        <li>${icon("box")}Supplies included</li>
+        <li>${icon("clock")}Open daily, 7am–7pm</li>
       </ul>
     </div>
     <div class="hero-media">

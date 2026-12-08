@@ -127,7 +127,7 @@ This is the single biggest lever for "cleaning service near me", "cleaners in Le
   - unless clients visit an office, in which case show it
 - **Service areas:** add Victoria Island, Ikoyi, Lekki, Ajah, Oniru, Lekki Phase 1, Chevron, Sangotedo, Banana Island and Eko Atlantic. The limit is 20.
 - **Phone:** +234 814 368 6278. **Website:** the home page URL.
-- **Hours:** set them, and use exactly the same hours on the website (`hours` in `site.mjs`).
+- **Hours:** Monday to Sunday, 7:00 AM – 7:00 PM. This is exactly what the website shows; keep them identical.
 - **Verification:** usually a video. Film the branded equipment, the uniform, the office or signage, and proof of the business such as the CAC certificate. Keep it continuous, with no cuts.
 
 ### 2. Fill everything in
@@ -136,7 +136,7 @@ This is the single biggest lever for "cleaning service near me", "cleaners in Le
 
 **Description** (750 characters maximum; paste this):
 
-> Yumamis Integrated Services Limited provides professional cleaning and property maintenance in Victoria Island, Ikoyi, Lekki and Ajah, Lagos. We offer regular home cleaning, deep cleaning, move-in and move-out cleaning, apartment and short-let cleaning, office and commercial building cleaning, estate cleaning, post-construction and post-renovation cleaning, window and glass cleaning, upholstery and sofa cleaning, and property maintenance including plumbing and electrical repairs. Our uniformed, trained team works to a clear checklist, and every client receives a written scope and quote before work begins. People • Spaces • Solutions. Your trusted service partner.
+> Yumamis Integrated Services Limited provides professional cleaning and property maintenance in Victoria Island, Ikoyi, Lekki and Ajah, Lagos. We offer regular home cleaning, deep cleaning, move-in and move-out cleaning, apartment and short-let cleaning, office and commercial building cleaning, estate cleaning, post-construction and post-renovation cleaning, window and glass cleaning, upholstery and sofa cleaning, and property maintenance, including plumbing and electrical. Our vetted, uniformed team brings its own supplies and equipment, works to a checklist and is open every day from 7am to 7pm, with same-day and next-day visits usually available. Every client receives a written scope and quote before work begins. People • Spaces • Solutions.
 
 **Attributes:** set *Online estimates*, *Onsite services* and, if true, *Women-owned*.
 

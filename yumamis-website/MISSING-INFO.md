@@ -5,7 +5,7 @@ The site works without these, but each one adds trust or ranking. Most go into `
 | # | What | Why | Where it goes |
 |---|---|---|---|
 | 1 | **Domain name**, e.g. `yumamis.com.ng` | Needed for Google Search Console, the sitemap and a professional email | `url`, then see README → "Connect the domain" |
-| 2 | **Opening hours**, e.g. Mon–Sat 8am–6pm | Shown on the site and in Google's structured data. Must match the Google Business Profile exactly | `hours` (e.g. `"Mo-Sa 08:00-18:00"`) and `hoursDisplay` (e.g. `"Mon–Sat, 8am–6pm"`) |
+| 2 | ~~Opening hours~~ ✅ **Done:** every day, 7am–7pm | Use exactly the same hours on the Google Business Profile | `hours`, `hoursDisplay` |
 | 3 | **CAC RC number** | A strong trust signal for office, estate and developer clients | `rcNumber` (shown in the footer) |
 | 4 | **Google Business Profile link** | Links the site and the map listing together | `googleBusinessUrl` |
 | 5 | **Google review link** | Turns on the big "Leave a Google review" button on `/review/` | `googleReviewUrl` |
@@ -20,10 +20,10 @@ The site works without these, but each one adds trust or ranking. Most go into `
 
 The website deliberately avoids promises Yumamis hasn't confirmed. If any of these are true, tell the developer and they can be added to the service pages and FAQs, which strengthens them:
 
-- [ ] Are **quotes/site inspections free**? Then "Free quote" can be added to the buttons.
-- [ ] Does Yumamis **bring its own cleaning supplies and equipment**? The FAQ currently says "Yes, we can", and that the quote states what is included. Confirm this is always true.
-- [ ] **Same-day or next-day** availability? Currently not promised.
-- [ ] Are staff **background-checked / guarantor-verified**? That is a big selling point in Ikoyi and VI if true.
+- [ ] Are **quotes/site inspections free**? Not confirmed yet, so the site says "written quote", not "free quote".
+- [x] **Brings its own cleaning supplies and equipment.** Confirmed and now on the site.
+- [x] **Same-day and next-day bookings** are usually possible. Confirmed and now on the site (worded "usually possible", subject to schedule).
+- [x] **Staff are vetted.** Confirmed and now on the site.
 - [ ] Is the business **insured**? What kind?
 - [ ] **Payment methods**: bank transfer, POS, cash?
 - [ ] Is it **women-owned**? It can be set as a Google Business Profile attribute.
