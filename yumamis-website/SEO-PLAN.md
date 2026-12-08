@@ -136,7 +136,7 @@ This is the single biggest lever for "cleaning service near me", "cleaners in Le
 
 **Description** (750 characters maximum; paste this):
 
-> Yumamis Integrated Services Limited provides professional cleaning and property maintenance in Victoria Island, Ikoyi, Lekki and Ajah, Lagos. We offer regular home cleaning, deep cleaning, move-in and move-out cleaning, apartment and short-let cleaning, office and commercial building cleaning, estate cleaning, post-construction and post-renovation cleaning, window and glass cleaning, upholstery and sofa cleaning, and property maintenance, including plumbing and electrical. Our vetted, uniformed team brings its own supplies and equipment, works to a checklist and is open every day from 7am to 7pm, with same-day and next-day visits usually available. Every client receives a written scope and quote before work begins. People • Spaces • Solutions.
+> Yumamis Integrated Services Limited provides professional cleaning and property maintenance in Victoria Island, Ikoyi, Lekki and Ajah, Lagos. We offer regular home cleaning, deep cleaning, move-in and move-out cleaning, apartment and short-let cleaning, office and commercial building cleaning, estate cleaning, post-construction and post-renovation cleaning, window and glass cleaning, upholstery and sofa cleaning, and property maintenance, including plumbing and electrical. Our vetted, uniformed team brings its own supplies and equipment, works to a checklist and is open every day, 7am–7pm, with same-day and next-day visits usually available. Every client receives a written scope and quote before work begins. People • Spaces • Solutions.
 
 **Attributes:** set *Online estimates*, *Onsite services* and, if true, *Women-owned*.
 
