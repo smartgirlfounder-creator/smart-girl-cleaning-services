@@ -7,7 +7,16 @@ import { marked } from "marked";
 import YAML from "yaml";
 import { site, wa, WA_GENERAL, areas, categories, services, photos, generalFaqs } from "../content/site.mjs";
 import { icon, WA_ICON } from "./icons.mjs";
-import { cms } from "../content/cms.mjs";
+import { cms as cmsSettings } from "../content/cms.mjs";
+// On Netlify the repository, branch and site address are read from the build environment,
+// so the /admin panel works in whichever GitHub account the site lives in.
+const fromEnvRepo = (process.env.REPOSITORY_URL || "").match(/github\.com[/:]([^/]+\/[^/.]+)/);
+const cms = {
+  ...cmsSettings,
+  repo: fromEnvRepo ? fromEnvRepo[1] : cmsSettings.repo,
+  branch: process.env.BRANCH || process.env.HEAD || cmsSettings.branch,
+  siteDomain: (process.env.URL || "").replace(/^https?:\/\//, "").replace(/\/.*$/, "") || cmsSettings.siteDomain,
+};
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(root, "dist");
