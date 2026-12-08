@@ -1,0 +1,7 @@
+# Netlify reads these settings automatically, so importing the repository needs no manual build settings.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

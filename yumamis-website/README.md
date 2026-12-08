@@ -74,36 +74,46 @@ Ideas for the next guides are in [SEO-PLAN.md](SEO-PLAN.md#content-calendar).
 
 ## One-time setup (for whoever deploys the site)
 
-### A. Host on Netlify (free)
+### A. Put the site in the client's own accounts
 
-The Kaffy site already uses GitHub Pages in this repository, so Yumamis goes on Netlify.
+The client owns everything: the code, the hosting and the logins, all under **his own email**.
 
-1. Merge this site into the branch the live site should be built from. `content/cms.mjs` assumes `claude/video-editor-setup-coach-qultfy`; change it if you use another branch.
-2. Netlify → **Add new site → Import an existing project → GitHub** → choose `smart-girl-cleaning-services`.
-3. Use these build settings:
-   - **Base directory:** `yumamis-website`
-   - **Build command:** `npm run build`
-   - **Publish directory:** `yumamis-website/dist` (Netlify shows it as `dist` relative to the base)
-   - **Branch:** the branch from step 1
-4. Deploy, then rename the site to **`yumamis`** under *Site configuration → Change site name*. The site is then at `yumamis.netlify.app`.
+1. **He creates two free accounts with his email:**
+   - **GitHub** at github.com. GitHub stores the website files and is where his `/admin` edits are saved.
+   - **Netlify** at netlify.com. Choose **"Sign up with GitHub"** so the two accounts are linked.
+2. **Move the site into its own repository, owned by him:**
+   - Create a private repository called `yumamis-website`, with this folder's contents at the top level. The `yumamis-website/` folder in the original repo becomes the whole repo.
+   - Then use *Settings → Transfer ownership* to move it to his GitHub account. He accepts the email from GitHub.
+   - Add the developer as a collaborator (*Settings → Collaborators*) so they can still help.
+3. Edit **`content/cms.mjs`**:
+   - `repo`: `"HIS-GITHUB-USERNAME/yumamis-website"`
+   - `branch`: `"main"`
+   - `folder`: `""`
+4. **Netlify** → *Add new site → Import an existing project → GitHub* → pick `yumamis-website`.
+   - `netlify.toml` already sets the build: command `npm run build`, publish `dist`.
+   - Click **Deploy**.
+5. Rename the site under *Site configuration → Change site name* to **`yumamis`**, so its address is `yumamis.netlify.app`. If that name is taken, put the name you chose in `siteDomain` in `content/cms.mjs`.
+
+**Free plan:** Netlify does **not** put a badge or logo on the live site. A custom domain and HTTPS are free, and a small site like this stays well inside the free allowance.
 
 ### B. Let the /admin panel log in (GitHub OAuth)
 
-1. GitHub → *Settings → Developer settings → OAuth Apps → New OAuth App*. Fill in:
-   - Homepage URL: `https://yumamis.netlify.app`
+Do this **in his GitHub and Netlify accounts**.
+
+1. GitHub → *Settings → Developer settings → OAuth Apps → New OAuth App*:
+   - Homepage URL: `https://yumamis.netlify.app` (or the real domain)
    - Authorization callback URL: `https://api.netlify.com/auth/done`
 2. Copy the **Client ID** and generate a **Client secret**.
 3. Netlify → *Site configuration → Access & security → OAuth → Install provider → GitHub*. Paste both values.
-4. Go to `https://yumamis.netlify.app/admin/` and log in.
+4. Go to `/admin/` on the site and choose *Login with GitHub*.
 
-Anyone who edits through /admin needs write access to the GitHub repository.
+Anyone who edits through /admin needs write access to the repository. He has it as the owner; add staff as collaborators.
 
 ### C. Connect the domain
 
 1. Buy the domain, for example `yumamis.com.ng` or `yumamis.ng`, from a Nigerian registrar such as Whogohost, Qservers or Web4Africa.
 2. Netlify → *Domain management → Add a domain*. Follow the DNS instructions. HTTPS is free and automatic.
 3. Open **`content/site.mjs`** and set `url:` to the real domain, for example `https://yumamis.com.ng`. Every canonical link, the sitemap and the structured data use it.
-4. If the Netlify site name is not `yumamis`, set `siteDomain` in **`content/cms.mjs`** to match.
 5. Commit, and Netlify rebuilds.
 
 ### D. Google
