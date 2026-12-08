@@ -24,9 +24,10 @@ The website deliberately avoids promises Yumamis hasn't confirmed. If any of the
 - [x] **Brings its own cleaning supplies and equipment.** Confirmed and now on the site.
 - [x] **Same-day and next-day bookings** are usually possible. Confirmed and now on the site (worded "usually possible", subject to schedule).
 - [x] **Staff are vetted.** Confirmed and now on the site.
-- [ ] Is the business **insured**? What kind?
+- [ ] **Insurance:** not yet. The site makes no insurance claim. Tell the developer once it's in place: it's worth adding.
 - [ ] **Payment methods**: bank transfer, POS, cash?
 - [ ] Is it **women-owned**? It can be set as a Google Business Profile attribute.
-- [ ] Do the **plumbing and electrical** jobs use Yumamis' own staff or partner tradespeople? The site currently says "coordinated by Yumamis with qualified tradespeople".
+- [x] **Plumbing and electrical** go to partner tradespeople (confirmed). The site says "coordinated by Yumamis with qualified tradespeople".
 - [ ] A **physical office address** in Victoria Island that clients can visit? If not, keep it hidden on Google (a service-area business).
-- [ ] Any **other areas** to add later, e.g. Oniru, Eko Atlantic, VGC, Ikota or Surulere? Each new area can get its own page.
+- [x] **No new areas for now.** Focus on VI, Ikoyi, Lekki and Ajah first.
+- [x] **Satisfaction guarantee and eco-friendly products:** confirmed and on the site. The guarantee is worded as "tell us within 24 hours and we come back to put it right at no extra cost". Change the 24 hours if Yumamis prefers another window.

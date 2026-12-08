@@ -121,7 +121,7 @@ This is the single biggest lever for "cleaning service near me", "cleaners in Le
   - Upholstery cleaning service
   - Property maintenance
   - Handyman / handywoman / handyperson
-- Add *Plumber* and *Electrician* only if Yumamis actually takes and completes those jobs directly.
+- Do **not** add *Plumber* or *Electrician*: those jobs go to partner tradespeople, not Yumamis staff.
 - **Location type:** a **service-area business**. Yumamis goes to clients, so:
   - enter the Victoria Island office address for verification, then choose to **hide the address**
   - unless clients visit an office, in which case show it
@@ -136,9 +136,11 @@ This is the single biggest lever for "cleaning service near me", "cleaners in Le
 
 **Description** (750 characters maximum; paste this):
 
-> Yumamis Integrated Services Limited provides professional cleaning and property maintenance in Victoria Island, Ikoyi, Lekki and Ajah, Lagos. We offer regular home cleaning, deep cleaning, move-in and move-out cleaning, apartment and short-let cleaning, office and commercial building cleaning, estate cleaning, post-construction and post-renovation cleaning, window and glass cleaning, upholstery and sofa cleaning, and property maintenance, including plumbing and electrical. Our vetted, uniformed team brings its own supplies and equipment, works to a checklist and is open every day, 7am–7pm, with same-day and next-day visits usually available. Every client receives a written scope and quote before work begins. People • Spaces • Solutions.
+> Yumamis Integrated Services Limited provides professional cleaning services in Lagos, focused on Victoria Island, Ikoyi, Lekki and Ajah. We offer regular home cleaning, deep cleaning, move-in and move-out cleaning, apartment and short-let cleaning, office and commercial building cleaning, estate cleaning, post-construction and post-renovation cleaning, window and glass cleaning, upholstery and sofa cleaning, and property maintenance. Our vetted, uniformed team brings its own equipment and eco-friendly products, and is open every day, 7am–7pm, with same-day and next-day visits usually available. Every client gets a written quote before work begins, and our satisfaction guarantee means we put right anything that was missed. People • Spaces • Solutions.
 
 **Attributes:** set *Online estimates*, *Onsite services* and, if true, *Women-owned*.
+
+**Focus:** dominate Victoria Island, Ikoyi, Lekki and Ajah first; no other areas for now. The home page targets **"cleaning services in Lagos"**. Google shows map results mostly to people near the business, so the broad Lagos search is won through the website, reviews that mention Lagos, and links from Lagos directories. That is why every listing should say "Lagos".
 
 **Booking link:** the `/book/` page URL.
 

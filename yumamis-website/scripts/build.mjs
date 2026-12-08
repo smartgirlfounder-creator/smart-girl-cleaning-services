@@ -266,9 +266,9 @@ const stepsHtml = `<ol class="steps">${STEPS.map(([h, p], i) => `<li><span class
 const COMMITMENTS = [
   ["file", "Written scope and price first", "No surprises. You see exactly what will be done, and what it costs, before work begins."],
   ["users", "Vetted, uniformed team", "Every cleaner is vetted before joining us and arrives in Yumamis uniform, with one point of contact."],
-  ["box", "We bring the supplies", "Our team brings its own cleaning products and equipment, so you don't need to buy anything."],
+  ["drop", "Eco-friendly supplies included", "We bring our own equipment and eco-friendly cleaning products, gentle on your home, family and pets."],
   ["clock", "Same-day and next-day visits", "Open every day, 7am to 7pm. Same-day and next-day bookings are usually possible."],
-  ["shield", "Respect for people and property", "We respect your privacy, access instructions, house rules and the surfaces we clean."],
+  ["shield", "Satisfaction guarantee", "If any part of the agreed work isn't right, tell us within 24 hours and we come back to put it right at no extra cost."],
   ["tools", "Cleaning and maintenance in one", "One trusted partner for cleaning, plumbing, electrical and general upkeep."],
 ];
 const commitmentsHtml = `<div class="grid g3 feats">${COMMITMENTS.map(([ic, h, p]) => `<div class="feat"><span class="ic-wrap">${icon(ic)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("")}</div>`;
@@ -281,7 +281,7 @@ const guidesSection = (list, h = "Helpful cleaning guides") => (list.length ? `<
 add("/", {
   priority: "1.0",
   title: "Cleaning Services in Lagos | VI, Ikoyi, Lekki & Ajah | Yumamis",
-  description: "Professional home, office, deep and post-construction cleaning in Victoria Island, Ikoyi, Lekki and Ajah, Lagos, plus plumbing and maintenance. Book Yumamis today.",
+  description: "Trusted cleaning services in Lagos: home, office, deep and post-construction cleaning in Victoria Island, Ikoyi, Lekki and Ajah. Eco-friendly, satisfaction guaranteed.",
   schema: [faqSchema(generalFaqs)],
   body: `
 <section class="hero">
@@ -292,9 +292,9 @@ add("/", {
       <p class="lede">Yumamis Integrated Services provides home cleaning, deep cleaning, post-construction cleaning, office cleaning and property maintenance across <a href="/${areas[0].slug}/">Victoria Island</a>, <a href="/${areas[1].slug}/">Ikoyi</a>, <a href="/${areas[2].slug}/">Lekki</a> and <a href="/${areas[3].slug}/">Ajah</a>. One trusted partner, a written quote before work starts, and a uniformed team that respects your space.</p>
       <div class="btns"><a class="btn btn-gold btn-lg" href="/book/" data-track="book_click" data-label="hero">Book a Cleaner ${icon("arrow")}</a>${waBtn(WA_GENERAL, "Chat on WhatsApp", "btn btn-wa btn-lg", "hero")}</div>
       <ul class="trust">
-        <li>${icon("file")}Written quote</li>
+        <li>${icon("shield")}Satisfaction guarantee</li>
         <li>${icon("users")}Vetted team</li>
-        <li>${icon("box")}Supplies included</li>
+        <li>${icon("drop")}Eco-friendly products</li>
         <li>${icon("clock")}Open daily, 7am–7pm</li>
       </ul>
     </div>

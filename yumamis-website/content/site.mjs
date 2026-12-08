@@ -193,7 +193,7 @@ export const categories = [
 ];
 
 const faqQuote = (what) => ({ q: `How much does ${what} cost?`, a: "Every job is priced on its own scope. The price depends on the size and condition of the property, the tasks you need, how many people and hours the job takes, and your location. Send photos, the number of rooms and your location on WhatsApp, and we will send a written quote before any work starts." });
-const faqSupplies = { q: "Do you bring cleaning equipment and products?", a: "Yes. Our team brings its own cleaning products and equipment, so you do not need to buy anything. If you prefer particular products, or have surfaces that need special care, tell us and we will plan for it." };
+const faqSupplies = { q: "Do you bring cleaning equipment and products?", a: "Yes. Our team brings its own equipment and eco-friendly cleaning products, so you do not need to buy anything. If you prefer particular products, or have surfaces that need special care, tell us and we will plan for it." };
 
 export const services = [
   // ---------- RESIDENTIAL ----------
@@ -580,7 +580,7 @@ export const generalFaqs = [
   { q: "Do you also do repairs?", a: "Yes. Yumamis coordinates qualified plumbers, electricians and handymen for property maintenance, so cleaning and upkeep come from one partner." },
   { q: "Are your cleaners vetted?", a: "Yes. Every Yumamis cleaner is vetted before joining the team, trained to our checklists and arrives in Yumamis uniform, so you and your security team always know who is at the door." },
   { q: "Can I book a cleaner for today or tomorrow?", a: "Often, yes. Same-day and next-day bookings are usually possible, depending on the size of the job and our schedule. We work every day from 7am to 7pm. Send a WhatsApp message and we will confirm availability straight away." },
-  { q: "Do I need to provide cleaning products?", a: "No. Our team brings its own cleaning products and equipment. Tell us if you prefer particular products or have delicate surfaces." },
+  { q: "Do I need to provide cleaning products?", a: "No. Our team brings its own equipment and eco-friendly cleaning products, which are gentle on your home, family and pets. Tell us if you prefer particular products or have delicate surfaces." },
   { q: "Can I book a one-off clean?", a: "Yes. You can book a one-off deep clean, move-in clean or post-construction clean, or set up a regular weekly or monthly schedule." },
-  { q: "What happens if I am not happy with the cleaning?", a: "Tell us as soon as possible, with photos if you can. We check the work against the agreed scope and follow up to put right anything that was missed." },
+  { q: "Do you offer a satisfaction guarantee?", a: "Yes. If any part of the agreed work is not right, tell us within 24 hours, with photos if you can, and we will come back to put it right at no extra cost." },
 ];
