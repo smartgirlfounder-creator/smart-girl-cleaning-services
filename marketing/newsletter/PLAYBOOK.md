@@ -82,3 +82,5 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 - Agbaje Mubarak, mubarakagbaje04@gmail.com (Launch Guide, said yes, welcome sent 2 Dec 2026). Tag launch-guide.
 - Idowu Mayowa, idowuojodun@gmail.com (Launch Guide, said yes, welcome sent 7 Dec 2026). Tag launch-guide. NOT in the Sender import CSV made 4 Dec; add when Sender is connected.
 - Note (7 Dec 2026): Kaffy is moving to Sender (sender.net). Import CSV (242 contacts incl. Mubarak) was given to her on 4 Dec. Until she says "Sender is ready", don't build Mailchimp drafts; just welcome new sign-ups from Gmail and list them here.
+- Albert Oseabhi, skilledreserves@gmail.com and Ijeoma Nnadozie, dozieijeoma4@gmail.com (Launch Guide, said yes, welcome sent 9 Dec 2026). Not in the 4 Dec Sender CSV; add when Sender is connected.
+- Skipped 9 Dec: Sukurah Mojisola (fataimojisolasukurah@email.com, probably a typo for gmail.com; ask Kaffy), Fem Okozogbon (no consent tick).
