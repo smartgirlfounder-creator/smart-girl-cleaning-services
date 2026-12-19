@@ -89,3 +89,6 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 
 - 19 Dec 2026: added to Sender group aQR79L and sent the welcome email: Eno James jameseno644@gmail.com, Ada Benita adabenita2018@gmail.com, Grace Ike tommygrace002@gmail.com, Daniel Oluwasanya ayooluwasanya@gmail.com (Launch Guide, said yes).
 - 19 Dec 2026: 4 levels newsletter sent to 280 people via Sender (campaign rkgpG2). Tuesday 22 Dec email (floor price) approved for preview: 2026-12-22-tuesday.html.
+
+## How Cleaning Calculator Pro works (describe it accurately)
+It does NOT generate prices on its own. The owner sets it up once with their own rates (staff pay, feeding, materials, equipment, transport, overhead) and currency (26 African currencies, works outside Nigeria). Each quote is then built from those real costs plus profit, and produces an itemised quote/invoice. Never write "enter the job and it gives you the price".

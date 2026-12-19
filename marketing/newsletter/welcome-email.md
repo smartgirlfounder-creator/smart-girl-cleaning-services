@@ -29,7 +29,7 @@ Add them up. Then put your profit ON TOP. If your price doesn't cover all six pl
 
 Most cleaners lose money this way without knowing it. They pick a price that "feels right" instead of calculating it.
 
-That's why I built **Cleaning Calculator Pro**. You enter the job and it works out your real cost, your profit and a professional quotation you can send on WhatsApp, all from your phone.
+That's why I built **Cleaning Calculator Pro**. You set it up once with your own costs (staff pay, feeding, materials, equipment, transport and overhead) in your own currency. After that, every quote is built from your real costs plus your profit, and you get a professional quotation you can send on WhatsApp, all from your phone.
 
 👉 Get Cleaning Calculator Pro (₦20,000, one-time payment, no subscription):
 https://cleaningcalssales.smartgirlfounder.workers.dev/
