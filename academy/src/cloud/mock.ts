@@ -70,7 +70,7 @@ export function createMockCloud(): CloudApi {
     onAuthChange(cb) {
       listeners.push(cb);
     },
-    async signUp(fullName, email, password) {
+    async signUp(fullName, email, password, _emailTips = false) {
       const e = email.trim().toLowerCase();
       if (db.users.some((u) => u.email === e)) throw new Error("An account with this email already exists. Sign in instead.");
       if (password.length < 8) throw new Error("Choose a stronger password: at least 8 characters.");

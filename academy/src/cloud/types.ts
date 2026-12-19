@@ -97,7 +97,7 @@ export interface CloudApi {
   readonly kind: "supabase" | "mock";
   available(): Promise<boolean>;
   onAuthChange(cb: () => void): void;
-  signUp(fullName: string, email: string, password: string): Promise<{ needsConfirmation: boolean }>;
+  signUp(fullName: string, email: string, password: string, emailTips?: boolean): Promise<{ needsConfirmation: boolean }>;
   signIn(email: string, password: string): Promise<void>;
   signOut(): Promise<void>;
   loadAccount(): Promise<Account | null>;

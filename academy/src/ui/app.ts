@@ -189,7 +189,7 @@ export class App {
       }
       void this.busy(async () => {
         if (kind === "signup") {
-          const r = await cloud.signUp(val("name"), val("email"), String(f.get("password")));
+          const r = await cloud.signUp(val("name"), val("email"), String(f.get("password")), f.get("tips") === "on");
           if (r.needsConfirmation) {
             c.notice = { tone: "info", text: "Account created. Check your email to confirm it, then sign in." };
             return;

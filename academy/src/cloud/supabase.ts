@@ -49,8 +49,8 @@ export function createSupabaseCloud(): CloudApi {
       });
     },
 
-    async signUp(fullName, email, password) {
-      const data = check(await db().auth.signUp({ email: email.trim(), password, options: { data: { full_name: fullName.trim() } } }));
+    async signUp(fullName, email, password, emailTips = false) {
+      const data = check(await db().auth.signUp({ email: email.trim(), password, options: { data: { full_name: fullName.trim(), email_tips: emailTips } } }));
       return { needsConfirmation: !data.session };
     },
 

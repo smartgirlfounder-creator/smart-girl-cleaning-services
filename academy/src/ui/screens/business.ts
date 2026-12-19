@@ -56,6 +56,7 @@ export function accountScreen(c: CloudState): string {
         <label for="auth-email">Email</label><input id="auth-email" name="email" class="input" type="email" autocomplete="email" required>
         <label for="auth-password">Password${signup ? " (at least 8 characters)" : ""}</label>
         <input id="auth-password" name="password" class="input" type="password" autocomplete="${signup ? "new-password" : "current-password"}" required minlength="${signup ? 8 : 1}">
+        ${signup ? `<label class="check-row" for="auth-tips"><input id="auth-tips" name="tips" type="checkbox" data-key="auth-tips"> <span>Send me cleaning business tips by email from Kaffy Olaitan (Smart Girl Cleaning Coach). You can unsubscribe at any time.</span></label>` : ""}
         ${notice(c)}
         <button class="btn btn-primary" type="submit" data-key="auth-submit" ${c.busy ? "disabled" : ""}>${c.busy ? "Please wait…" : signup ? "Create my account" : "Sign in"}</button>
       </form>
