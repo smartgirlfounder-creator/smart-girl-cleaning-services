@@ -86,3 +86,6 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 - Skipped 9 Dec: Sukurah Mojisola (fataimojisolasukurah@email.com, probably a typo for gmail.com; ask Kaffy), Fem Okozogbon (no consent tick).
 - Akaba Jennifer umukorojeni3@gmail.com, Temi Adeniyi temitopeadeniyi268@gmail.com, Sarah Emmanuel se862807@gmail.com (Launch Guide, said yes, welcome sent 14 Dec 2026). Add when Sender is connected.
 - Oluwapelumi Akinniranye akinnsprecious@gmail.com, Loom&Lather Cleaning Services loomlathercleaningservices@gmail.com, Juliet Nzeli julietnzeli1@gmail.com, Clara-Mary Bonsu bonsuclaramary@gmail.com (Launch Guide, said yes, welcome sent 16 Dec 2026). Tag launch-guide. Add when Sender is connected.
+
+- 19 Dec 2026: added to Sender group aQR79L and sent the welcome email: Eno James jameseno644@gmail.com, Ada Benita adabenita2018@gmail.com, Grace Ike tommygrace002@gmail.com, Daniel Oluwasanya ayooluwasanya@gmail.com (Launch Guide, said yes).
+- 19 Dec 2026: 4 levels newsletter sent to 280 people via Sender (campaign rkgpG2). Tuesday 22 Dec email (floor price) approved for preview: 2026-12-22-tuesday.html.
