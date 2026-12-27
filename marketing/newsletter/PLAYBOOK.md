@@ -89,6 +89,10 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 
 - 19 Dec 2026: added to Sender group aQR79L and sent the welcome email: Eno James jameseno644@gmail.com, Ada Benita adabenita2018@gmail.com, Grace Ike tommygrace002@gmail.com, Daniel Oluwasanya ayooluwasanya@gmail.com (Launch Guide, said yes).
 - 19 Dec 2026: 4 levels newsletter sent to 280 people via Sender (campaign rkgpG2). Tuesday 22 Dec email (floor price) approved for preview: 2026-12-22-tuesday.html.
+- 27 Dec 2026 (catch-up run; the 21 and 23 Dec runs were missed): added to Sender group aQR79L: Olamide Swizz midebane@gmail.com and Faith Omeje faithomeje1@gmail.com (welcomes already sent 19 Dec), Ima Usen imaekere12@gmail.com, Tunde Adegboro safespace.solutions.ltd@gmail.com, Abundance Christopher christopherabundance@gmail.com, Nkwain Ngoin nkwainlarissangoin@gmail.com, Olaide Lawal olaidelawal004@gmail.com, Harley H katieaquilarzz@gmail.com, Peace Obadike peaceobadike@gmail.com (welcomes sent 27 Dec), and Amudalat Ibrahim ahmedaishakemisola15@gmail.com (NO welcome sent: already bought Cleaning Calculator Pro on 23 Dec and has an open support issue, so don't pitch the calculator).
+- Skipped 27 Dec, no consent tick: Tamunoboma Jack, Omony Ocaya.
+- 27 Dec 2026: checked Sender. The floor price email (2026-12-22-tuesday.html) was only ever sent as a preview (jRABwv, kR6gx6), never to the list. No 24 Dec email exists. NEXT RUN (Mon 28 Dec, for Tue 29 Dec): use the floor price email, changing "On Saturday I told you" and any other dates to fit.
+- 4 levels newsletter (rkgpG2) as of 27 Dec: 280 sent, 40 opens, 4 clicks, 11 bounces.
 
 ## How Cleaning Calculator Pro works (describe it accurately)
 It does NOT generate prices on its own. The owner sets it up once with their own rates (staff pay, feeding, materials, equipment, transport, overhead) and currency (26 African currencies, works outside Nigeria). Each quote is then built from those real costs plus profit, and produces an itemised quote/invoice. Never write "enter the job and it gives you the price".
