@@ -1,6 +1,6 @@
 ---
 title: "Cleaning Industry News – 27 December 2026"
-description: "Cleaners in Spain and India win better pay after Christmas-week strikes, a robot vacuum giant skips CES, and what it all means for your cleaning business."
+description: "Christmas-week strikes by cleaners in Spain and India end in deals, a robot vacuum giant skips CES, and what it all means for your cleaning business."
 date: 2026-12-27
 category: Business Growth
 image: /images/articles/cleaning-industry-news.webp
@@ -25,7 +25,7 @@ Read the full story: [Metrópoli Abierta](https://metropoliabierta.elespanol.com
 ![An open truck piled high with rubbish bags (illustrative photo)](/images/articles/2026-12-27/truck-full-of-rubbish.webp)
 *Illustrative photo: Cao Huy on [Pexels](https://www.pexels.com/photo/man-putting-trash-on-the-truck-16708402/)*
 
-**What happened:** Sanitation workers in the Indian city of Dehradun began an indefinite strike on 23 December and ended it on 26 December, after reaching an agreement with the city authorities. One of their main demands was to raise the daily wage from ₹500 to ₹800. Rubbish had piled up across the city while they were away. Reports differ on exactly which demands were accepted in full.
+**What happened:** Sanitation workers in the Indian city of Dehradun began an indefinite strike on 23 December and ended it on 26 December, after reaching an agreement with the city authorities. One of their main demands was to raise the daily wage from ₹500 to ₹800. Rubbish had piled up across the city while they were away. Some reports say the new wage was agreed, but the full terms had not been published, and reports differ on which demands were accepted.
 
 **My take:** It took only a few days for a whole city to feel what cleaners do. Your clients are the same: they may not notice your work until the week it doesn't happen. So show them. Send before and after photos, and a short note of what your team did at the end of each job. When clients can see the value, the conversation about price becomes much easier.
 
@@ -36,11 +36,11 @@ Read the full story: [The Hans India](https://www.thehansindia.com/news/national
 ![A white robot vacuum on a grey wooden floor (illustrative photo)](/images/articles/2026-12-27/white-robot-vacuum.webp)
 *Illustrative photo: Andrey Matveev on [Pexels](https://www.pexels.com/photo/modern-white-robot-vacuum-cleaner-on-wood-floor-35147280/)*
 
-**What happened:** Earlier this month I told you Dreame had been reported as Europe's number one robot vacuum brand. Now the company has withdrawn from CES 2027, the huge technology show that opens in Las Vegas on 6 January. Dreame said it had adjusted its participation based on its annual product and marketing plans. The South China Morning Post reports that the company is facing questions about its finances, and that it declined to comment on its cash flow.
+**What happened:** Earlier this month I told you Dreame had been reported as Europe's number one robot vacuum brand. Now the company has withdrawn from CES 2027, the huge technology show that opens in Las Vegas on 6 January. Dreame said it had adjusted its participation based on its annual product and marketing plans. The South China Morning Post reports that the company is facing questions about its finances, and that it declined to comment on its cash flow. On 22 December the Chinese online retailer JD.com said it would invest in Dreame to help it through its difficulties; the companies have not shared the amount.
 
 **My take:** We don't know the full story, so I won't guess. But it is a good reminder before you spend big money on equipment. Don't buy because a brand is popular. Ask who will repair it, where you will get spare parts, and whether the warranty works in your country. A simple machine you can fix locally will often serve your business better than a fancy one nobody near you can repair.
 
-Read the full story: [South China Morning Post](https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal) and [Digitec](https://www.digitec.ch/en/page/dreame-withdraws-from-the-worlds-largest-tech-trade-fair-what-is-behind-it-44780)
+Read the full story: [South China Morning Post](https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal) and [Digitec](https://www.digitec.ch/en/page/dreame-withdraws-from-the-worlds-largest-tech-trade-fair-what-is-behind-it-44780), with the JD.com update from [China Daily](https://global.chinadaily.com.cn/a/202612/23/WS6b2b65abe4b03ebf851a3fad.html)
 
 ## Lagos waste teams work through Christmas Day
 
