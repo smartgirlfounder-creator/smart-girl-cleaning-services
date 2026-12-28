@@ -93,6 +93,9 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 - Skipped 27 Dec, no consent tick: Tamunoboma Jack, Omony Ocaya.
 - 27 Dec 2026: checked Sender. The floor price email (2026-12-22-tuesday.html) was only ever sent as a preview (jRABwv, kR6gx6), never to the list. No 24 Dec email exists. NEXT RUN (Mon 28 Dec, for Tue 29 Dec): use the floor price email, changing "On Saturday I told you" and any other dates to fit.
 - 4 levels newsletter (rkgpG2) as of 27 Dec: 280 sent, 40 opens, 4 clicks, 11 bounces.
+- 28 Dec 2026 run: added to Sender group aQR79L and sent the welcome email: Balogun Fehintola balogunislamiyahfehintola@gmail.com (Launch Guide, said yes). Skipped: Esingbemi Wura (no consent tick). No new YES replies.
+- 28 Dec 2026: floor price email saved as 2026-12-29-tuesday.html ("On Saturday" changed to "Last week"). Preview G6wP6J sent to bkP7LK. Real campaign J6EV6g (281 recipients) SCHEDULED for 2026-12-29 07:00 WAT. Scheduling works: POST /campaigns/{id}/schedule with {"schedule_time":"YYYY-MM-DDT07:00:00+01:00"}; Sender shows times in WAT.
+- NEXT RUN (Wed 30 Dec, for Thu 31 Dec): write the "your price is too high" email (promised in the 29 Dec teaser). It's New Year's Eve: a short, warm 2027 angle fits.
 
 ## How Cleaning Calculator Pro works (describe it accurately)
 It does NOT generate prices on its own. The owner sets it up once with their own rates (staff pay, feeding, materials, equipment, transport, overhead) and currency (26 African currencies, works outside Nigeria). Each quote is then built from those real costs plus profit, and produces an itemised quote/invoice. Never write "enter the job and it gives you the price".
