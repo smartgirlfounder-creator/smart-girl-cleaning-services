@@ -95,7 +95,11 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 - 4 levels newsletter (rkgpG2) as of 27 Dec: 280 sent, 40 opens, 4 clicks, 11 bounces.
 - 28 Dec 2026 run: added to Sender group aQR79L and sent the welcome email: Balogun Fehintola balogunislamiyahfehintola@gmail.com (Launch Guide, said yes). Skipped: Esingbemi Wura (no consent tick). No new YES replies.
 - 28 Dec 2026: floor price email saved as 2026-12-29-tuesday.html ("On Saturday" changed to "Last week"). Preview G6wP6J sent to bkP7LK. Real campaign J6EV6g (281 recipients) SCHEDULED for 2026-12-29 07:00 WAT. Scheduling works: POST /campaigns/{id}/schedule with {"schedule_time":"YYYY-MM-DDT07:00:00+01:00"}; Sender shows times in WAT.
-- NEXT RUN (Wed 30 Dec, for Thu 31 Dec): write the "your price is too high" email (promised in the 29 Dec teaser). It's New Year's Eve: a short, warm 2027 angle fits.
+- (done) NEXT RUN (Wed 30 Dec, for Thu 31 Dec): write the "your price is too high" email (promised in the 29 Dec teaser). It's New Year's Eve: a short, warm 2027 angle fits.
+- 29 Dec 2026: floor price email J6EV6g sent to 281 (as of 30 Dec: 14 opens, 1 click, 7 bounces).
+- 30 Dec 2026 run: added to Sender group aQR79L and sent the welcome email: Almaas Akintola almaasakintola14@gmail.com, Victoria Nwogu voninteriorhub@gmail.com, Ngozi Dibie dibiengozi49@gmail.com (Launch Guide, said yes). Also added to aQR79L without a new welcome (already welcomed before, re-submitted the form): Juliet Nzeli julietnzeli1@gmail.com, Daniel Oluwasanya ayooluwasanya@gmail.com. Smart Cleaners app opt-ins: none yet (profiles table empty). No YES replies.
+- 30 Dec 2026: wrote 2026-12-31-thursday.html ("Your price is too high." Here's what to say; New Year's Eve angle). Preview n5Nxzp sent to bkP7LK. Real campaign pYX8zy (283 recipients) SCHEDULED for 2026-12-31 07:00 WAT.
+- NEXT RUN (Mon 4 Jan 2027, for Tue 5 Jan): first email of 2027. Suggested topic: a simple 2027 pricing reset (review your costs and update your rates for the new year), then the calculator CTA.
 
 ## How Cleaning Calculator Pro works (describe it accurately)
 It does NOT generate prices on its own. The owner sets it up once with their own rates (staff pay, feeding, materials, equipment, transport, overhead) and currency (26 African currencies, works outside Nigeria). Each quote is then built from those real costs plus profit, and produces an itemised quote/invoice. Never write "enter the job and it gives you the price".
