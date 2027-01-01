@@ -21,6 +21,7 @@ const path = Astro.url.pathname;
 const nav = [
   { href: '/about/', label: 'About' },
   { href: '/speaking/', label: 'Speaking' },
+  { href: '/videos/', label: 'Videos' },
   { href: '/podcast/', label: 'Podcast' },
   { href: '/becoming-kaffy/', label: settings.documentaryName },
   { href: '/articles/', label: 'Articles' },
@@ -114,6 +115,7 @@ const ld = [person, ...schema];
             <p class="foot-h">Explore</p>
             <ul>
               <li><a href="/about/">About Kaffy</a></li>
+              <li><a href="/videos/">Free videos</a></li>
               <li><a href="/podcast/">{settings.podcastName}</a></li>
               <li><a href="/becoming-kaffy/">{settings.documentaryName}</a></li>
               <li><a href="/articles/">Articles and Insights</a></li>
@@ -173,12 +175,12 @@ const ld = [person, ...schema];
   .site-nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--champagne); text-underline-offset: 8px; }
   .site-nav .nav-cta { margin-left: 10px; }
   .site-nav .nav-social { margin-left: 6px; }
-  @media (max-width: 1640px) and (min-width: 1361px) { .site-nav .nav-social { display: none; } }
+  @media (max-width: 1780px) and (min-width: 1561px) { .site-nav .nav-social { display: none; } }
   .site-nav .nav-social a { display: grid; width: 32px; height: 32px; padding: 0; border-bottom: 0; }
   .site-nav .btn { min-height: 44px; padding: 12px 20px; font-size: 12px; white-space: nowrap; }
   .menu-btn { display: none; margin-left: auto; background: none; border: 1px solid var(--black); padding: 10px 16px; font: 600 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; cursor: pointer; color: var(--black); }
-  @media (max-width: 1760px) { .brand-sub { display: none; } }
-  @media (max-width: 1360px) {
+  @media (max-width: 2100px) { .brand-sub { display: none; } }
+  @media (max-width: 1560px) {
     .menu-btn { display: block; }
     .site-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--ivory); border-bottom: 1px solid var(--line); }
     .site-nav.open { display: block; }

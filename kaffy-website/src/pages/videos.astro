@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import YouTube from '../components/YouTube.astro';
+import VideoCard from '../components/VideoCard.astro';
+import videos from '../data/videos.json';
+import settings from '../data/settings.json';
+import { breadcrumbs } from '../lib/utils';
+
+const channel = settings.socials.find((s) => s.name === 'YouTube')?.url ?? 'https://www.youtube.com/@kaffyolaitan';
+---
+<Base
+  title="Free Cleaning Business Videos and Full Course | Kaffy Olaitan"
+  description="Watch Kaffy Olaitan's free full course on starting a cleaning business in Nigeria, plus videos on pricing, getting clients and growing."
+  schema={[breadcrumbs(Astro.site!, [['Home', '/'], ['Videos', '/videos/']])]}
+>
+  <PageHero eyebrow="Free videos" title="Learn to build a cleaning business" lead="Start with the full free course, then pick the video that matches where you are now.">
+    <div class="btn-row"><a class="btn" href={`${channel}?sub_confirmation=1`} target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+  </PageHero>
+  <section class="section white">
+    <div class="wrap course">
+      <span class="eyebrow">Start here &middot; {videos.featured.length}</span>
+      <h2>{videos.featured.title}</h2>
+      <YouTube url={videos.featured.id} title={videos.featured.title} />
+      <p><a class="link-arrow" href={`https://www.youtube.com/watch?v=${videos.featured.id}`} target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
+  </section>
+  {videos.groups.map((g, i) => (
+    <section class:list={['section', { white: i % 2 === 1 }]} id={g.slug}>
+      <div class="wrap">
+        <h2>{g.name}</h2>
+        <div class="grid g3">{g.videos.map((v) => <VideoCard video={v} />)}</div>
+      </div>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .course { max-width: 1000px; }
+  .course p { margin-top: 24px; }
+</style>

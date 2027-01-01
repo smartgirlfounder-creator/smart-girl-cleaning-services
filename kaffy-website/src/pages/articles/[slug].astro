@@ -2,6 +2,8 @@
 import { getCollection, getEntry, render, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Share from '../../components/Share.astro';
+import VideoCard from '../../components/VideoCard.astro';
+import videos from '../../data/videos.json';
 import settings from '../../data/settings.json';
 import { published, formatDate, slugify, breadcrumbs } from '../../lib/utils';
 
@@ -21,6 +23,10 @@ const related = all.filter((a) => a.id !== entry.id && a.data.category === d.cat
 const episode = d.relatedPodcast ? await getEntry('podcast', d.relatedPodcast) : undefined;
 const day = d.relatedDocumentary ? await getEntry('documentary', d.relatedDocumentary) : undefined;
 const words = (entry.body ?? '').split(/\s+/).length;
+// "Watch next": the full course plus two videos that rotate by article date.
+const pool = videos.groups.flatMap((g) => g.videos);
+const n = Math.floor(d.date.getTime() / 86400000) * 2;
+const watch = [videos.featured, pool[n % pool.length], pool[(n + 1) % pool.length]];
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
@@ -76,6 +82,15 @@ const schema = [
       <Share title={d.title} />
     </div>
   </article>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">Watch next</span>
+      <h2>Free videos for your cleaning business</h2>
+      <div class="grid g3">{watch.map((v) => <VideoCard video={v} />)}</div>
+      <p style="margin-top: 28px;"><a class="link-arrow" href="/videos/">See all free videos</a></p>
+    </div>
+  </section>
 
   {related.length > 0 && (
     <section class="section white">

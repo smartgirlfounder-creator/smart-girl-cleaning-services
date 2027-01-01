@@ -6,6 +6,9 @@ import speaking from '../data/speaking.json';
 import { published, formatDate } from '../lib/utils';
 import DiagnosticCall from '../components/DiagnosticCall.astro';
 import KindWords from '../components/KindWords.astro';
+import YouTube from '../components/YouTube.astro';
+import VideoCard from '../components/VideoCard.astro';
+import videos from '../data/videos.json';
 import SocialIcons from '../components/SocialIcons.astro';
 
 const podcast = published(await getCollection('podcast'));
@@ -46,7 +49,7 @@ const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: se
           <a class="btn" href="/speaking/#book">Book Kaffy to speak</a>
           <a class="btn ghost" href="/about/">Explore my work</a>
         </div>
-        <div class="watch"><a class="link-arrow light" href="/podcast/">Watch my content</a><SocialIcons tone="light" /></div>
+        <div class="watch"><a class="link-arrow light" href="/videos/">Watch my content</a><SocialIcons tone="light" /></div>
       </div>
     </div>
   </section>
@@ -62,6 +65,19 @@ const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: se
         <p>Now I teach the part of business most people are never taught: how customers think, why they buy, and how to build something that pays you properly. No hype. Just the thinking that works on Monday morning.</p>
         <a class="link-arrow" href="/about/">Read my story</a>
       </div>
+    </div>
+  </section>
+
+  <!-- FREE COURSE -->
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">Free full course &middot; {videos.featured.length}</span>
+      <h2>Start a cleaning business in 2027</h2>
+      <YouTube url={videos.featured.id} title={videos.featured.title} />
+      <div class="grid g3" style="margin-top: 28px;">
+        {videos.groups.slice(1).map((g) => <VideoCard video={g.videos[0]} />)}
+      </div>
+      <div class="btn-row"><a class="btn" href="/videos/">See all free videos</a></div>
     </div>
   </section>
 
