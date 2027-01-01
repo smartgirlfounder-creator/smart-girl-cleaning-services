@@ -103,3 +103,39 @@ When Kaffy shares new buyers, add them to this list; for any already in Mailchim
 
 ## How Cleaning Calculator Pro works (describe it accurately)
 It does NOT generate prices on its own. The owner sets it up once with their own rates (staff pay, feeding, materials, equipment, transport, overhead) and currency (26 African currencies, works outside Nigeria). Each quote is then built from those real costs plus profit, and produces an itemised quote/invoice. Never write "enter the job and it gives you the price".
+
+## YouTube videos in every email (Kaffy's request, 1 Jan 2027)
+Goal: grow real watch hours on public long videos (3,376 on 1 Jan 2027; aiming for 4,000 by 31 Jan 2027). Every email must carry a video that matches its lesson.
+1. Choose ONE main video that teaches the same topic as the email. Newer public long videos count too: check kaffy-website/src/data/videos.json on branch claude/video-editor-setup-coach-qultfy, and the channel if it can be opened. Never use Shorts, private, unlisted or members-only videos, and don't repeat the main video from the last 4 emails.
+2. Mention it once in the lesson with a text link, in a natural sentence, then fill {{VIDEO}} with the block below. Link to the normal YouTube watch page.
+3. Under the block, add one "Watch next" text link to a second related video.
+4. The video comes before the calculator button. Keep the calculator and consultation sections. Say what the viewer will learn, using only what the title supports unless you have read the transcript. Invite people to watch for the lesson: never ask them to leave it running or watch to boost hours.
+5. Log the main video ID in the campaign's line in this file.
+
+{{VIDEO}} block:
+```html
+<p style="margin:0 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#222222;"><strong>🎬 Watch the full lesson (LENGTH)</strong></p>
+<a href="https://www.youtube.com/watch?v=VIDEO_ID"><img src="https://i.ytimg.com/vi/VIDEO_ID/hqdefault.jpg" width="480" alt="Watch: VIDEO TITLE" style="display:block;width:100%;max-width:480px;height:auto;border:0;border-radius:6px;"></a>
+<p style="margin:10px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;"><a href="https://www.youtube.com/watch?v=VIDEO_ID" style="color:#00838c;font-weight:bold;">VIDEO TITLE</a></p>
+<p style="margin:10px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#222222;">Watch next: <a href="https://www.youtube.com/watch?v=SECOND_ID" style="color:#00838c;">SECOND TITLE</a></p>
+```
+
+Video library (public on 1 Jan 2027):
+- Full course: How to Start a Cleaning Business in Nigeria: Complete Guide 2027 (Full Free Course) (2 hr 13 min): tCVgYGV1Blo
+- Start your cleaning business: How to Start a Cleaning Business in 7 Days (Step by Step, 2027) (21 min): WLvY4kHrsp4
+- Start your cleaning business: How I Started My Cleaning Business With Nothing (No Equipment, No Clients) + Your 30-Day Plan (13 min): Kh1XLmYneP4
+- Start your cleaning business: How to Start a Cleaning Business With Just a Phone (16 min): sFD8HpQhsJY
+- Start your cleaning business: How Much Does It Cost to Start a Cleaning Business? (Low, Medium & Large Budget) (10 min): rNZSLXEMXNM
+- Start your cleaning business: 5 Reasons Cleaning Businesses Fail in the First Year (And How to Avoid Them) (19 min): zuTqY-urcso
+- Price your work properly: Why Clients Price You Cheap (and How to Fix It) | Live Q&A (1 hr 39 min): cbvGrpfcD9Y
+- Price your work properly: 4 Pricing Mistakes Keeping Your Cleaning Business Stuck (11 min): IF6OqHrWgzo
+- Price your work properly: How to Price Your First Post-Construction Cleaning Job (Step by Step) (7 min): lH0pH8CunK8
+- Get clients: How to Get Your First 5 Cleaning Clients (Without Social Media) (13 min): UN_zEX0zi-M
+- Get clients: Your First Cleaning Job Checklist: What to Do Before, During and After Your First Client (16 min): Ff8LasztiSI
+- Get clients: How to Set Up Google Business Profile for a Cleaning Business (Step by Step) (15 min): TNEwYihxSV4
+- Grow and run it without doing the cleaning: How to Own a Cleaning Business Without Doing the Cleaning | Run It Remotely in Nigeria (16 min): _6rMrj5gkJQ
+- Grow and run it without doing the cleaning: How to Run a Cleaning Business Without Doing the Cleaning | Systems & Subcontracting (12 min): vxU26s5LqA0
+- Grow and run it without doing the cleaning: The 4 Levels of Making Money in a Cleaning Business (Which One Are You?) (17 min): xagCFUM0J3A
+- Grow and run it without doing the cleaning: 4 Things to Do If Your Cleaning Business Is Stuck (11 min): o0xrqyKEkr0
+
+For Tue 5 Jan (2027 pricing reset): main video IF6OqHrWgzo (4 Pricing Mistakes), watch next cbvGrpfcD9Y (Why Clients Price You Cheap).
